@@ -1,0 +1,24 @@
+NETBOT AI FREE EDITION
+
+Versi gratis tanpa API key, tanpa backend, dan tanpa biaya langganan.
+Cara menggunakan:
+1. Ekstrak NETBOT_AI_FREE.zip.
+2. Buka folder NETBOT_AI_FREE.
+3. Klik dua kali index.html.
+4. Website berjalan di browser, termasuk secara offline.
+
+Fitur:
+- Beranda
+- Chatbot berbasis aturan dengan jawaban topik dasar
+- Materi keamanan jaringan
+- Kuis 5 soal dan skor otomatis
+- Profil pengembang
+
+Batasan:
+Chatbot bukan AI generatif. Ia mencocokkan kata kunci dengan jawaban yang telah disiapkan, sehingga respons terbatas. Tombol Gemini membuka layanan eksternal yang mungkin memiliki batas gratis, perubahan fitur, atau memerlukan akun. Website inti ini tidak memerlukan akun/API.
+
+Untuk publikasi online gratis, file statis ini dapat diunggah ke layanan hosting statis gratis. Publikasi memerlukan akun pada layanan tersebut dan ketentuan paket gratis dapat berubah.
+
+Pengembang: Fitri Nurjayanti Muin, S.Pd., M.Pd., Gr.
+SMK Negeri 3 Bone
+Mata Pelajaran: Keamanan Jaringan Komputer
